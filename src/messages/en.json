@@ -9,6 +9,71 @@
     "name": "Dishari",
     "tagline": "Paste a playlist. Get a schedule."
   },
+  "newPlan": {
+    "step1": "Step 1 of 4: Playlist",
+    "step2": "Step 2 of 4: Pace",
+    "step3": "Step 3 of 4: Checks",
+    "step4": "Step 4 of 4: Plan",
+    "subtitle": "Paste a YouTube playlist to create your personalized study schedule.",
+    "resolving": "Resolving playlist...",
+    "showAll": "Show all {count} videos",
+    "showLess": "Show fewer videos",
+    "moveUp": "Move up",
+    "moveDown": "Move down",
+    "continueToPace": "Continue to Pace",
+    "classesCount": "{count} classes, {duration}",
+    "watchOnYouTube": "Watch on YouTube"
+  },
+  "pace": {
+    "title": "Study Pace & Schedule",
+    "startDate": "Start date",
+    "days": "Study days and windows",
+    "sameForAllDays": "Same for all selected days",
+    "weeklyTime": "You have {time} a week.",
+    "mode": "Pacing mode",
+    "modeFastest": "Fastest (fill all available windows)",
+    "modeClassesPerWeek": "Classes per week",
+    "modeMinutesPerDay": "Minutes per day",
+    "modeDeadline": "Finish by date",
+    "speed": "Playback speed",
+    "studyFactor": "Extra time for pauses and notes",
+    "groupShortVideos": "Group short videos into classes"
+  },
+  "checks": {
+    "title": "Assessments & Checks",
+    "quizCadence": "Quiz cadence",
+    "assignmentCadence": "Assignment cadence",
+    "cadenceEvery": "Every {n} classes",
+    "cadenceEnd": "At the end",
+    "cadenceNone": "Never",
+    "questionCount": "Quiz questions count",
+    "assignmentMinutes": "Assignment duration (mins)",
+    "spacedReview": "Spaced review",
+    "spacedReviewDesc": "Micro-reviews at 1, 3, 7, and 21 days for retention",
+    "weeklyTest": "Weekly test",
+    "weeklyTestDesc": "A 45-minute test covering the previous 7 days",
+    "bufferDay": "Weekly catch-up day",
+    "bufferDayDesc": "Reserve the last study day of each week for catch-up"
+  },
+  "planPreview": {
+    "title": "Your Study Pathway",
+    "whyThisPlan": "Why this plan?",
+    "changeSettings": "Change settings",
+    "addToCalendar": "Add to calendar (.ics)",
+    "startPlan": "Start this plan",
+    "classesCount": "{count} classes",
+    "videoHours": "{duration} of video",
+    "finishesOn": "Finishes: {date}",
+    "studyDaysCount": "{count} study days",
+    "suggestionSpeed": "Watch at {speed} and finish {date}",
+    "suggestionLonger": "Lengthen windows 30m and finish {date}",
+    "suggestionDeadline": "Set target date to {date}",
+    "week": "Week {n}",
+    "back": "Back",
+    "next": "Continue",
+    "buildPlan": "Build Plan",
+    "calendarDownloaded": "Calendar (.ics) downloaded"
+  },
   "paste": {
     "label": "Paste a playlist link"
   },
@@ -30,12 +95,67 @@
     "banner": "You missed {n} classes. Let us fix the plan."
   },
   "today": {
-    "empty": "Nothing due today. Next class: {nextClass}."
+    "title": "Today",
+    "empty": "Nothing due today. Next class: {nextClass}.",
+    "startClass": "Start class",
+    "noPlan": "You do not have an active study plan.",
+    "createPlan": "Create a study plan",
+    "behind": "Behind by {count} classes",
+    "catchUp": "Catch up: {classLabel}",
+    "replanCta": "Adjust schedule",
+    "upcoming": "Next",
+    "completedAll": "All tasks for today are completed!"
+  },
+  "class": {
+    "openOnYouTube": "Open on YouTube",
+    "keyPoints": "Key points",
+    "notes": "Notes",
+    "quiz": "Quiz",
+    "quizComingSoon": "Quiz scheduled, coming soon (Phase 4)",
+    "notesPlaceholder": "Write your personal notes here...",
+    "saveNotes": "Save notes",
+    "notesSaved": "Notes saved",
+    "markDone": "Mark as done",
+    "markedDone": "Done",
+    "nextItem": "Next item",
+    "backToPathway": "Back to Pathway"
+  },
+  "plans": {
+    "title": "My Plans",
+    "active": "Active Plans",
+    "archived": "Archived Plans",
+    "version": "Version {v}",
+    "openPlan": "Open Plan",
+    "createNew": "Create New Plan",
+    "progress": "{percent}% complete",
+    "calendarFeed": "Calendar Feed (.ics)",
+    "copyLink": "Copy link",
+    "linkCopied": "Copied!"
+  },
+  "replan": {
+    "title": "Replan Schedule",
+    "subtitle": "Fallen behind? No problem, adjust your schedule to keep your pace.",
+    "strategy": "Choose strategy",
+    "shift": "Shift remaining classes",
+    "shiftDesc": "Moves remaining classes to next available study days, extending the finish date.",
+    "compress": "Finish on original date",
+    "compressDesc": "Increases daily study load to finish by the original deadline.",
+    "balanced": "Balanced adjustment",
+    "balancedDesc": "Slightly extends finish date while keeping daily load manageable.",
+    "diffTitle": "Schedule changes:",
+    "movedCount": "{count} classes moved to new dates",
+    "originalEnd": "Original finish date",
+    "newEnd": "New finish date",
+    "confirm": "Confirm New Schedule",
+    "canceling": "Cancel"
   },
   "error": {
     "import": "We could not read that playlist. Check that it is public or unlisted.",
     "generic": "Something went wrong. Please try again.",
-    "unauthorized": "Please sign in to continue."
+    "unauthorized": "Please sign in to continue.",
+    "invalidUrl": "Please enter a valid YouTube playlist link or ID.",
+    "mixNotSupported": "Auto-generated mix playlists (starting with RD) are not supported. Please use a regular playlist.",
+    "emptyInput": "Please enter a playlist link or ID."
   },
   "offline": "You are offline. Your plan is still here.",
   "ai": {
@@ -44,6 +164,23 @@
   },
   "report": "Report a problem",
   "credit": "Video by {channel}",
+  "order": {
+    "sequential": "Order looks sequential",
+    "mayBeOff": "Order may be off",
+    "noNumbering": "Using playlist order"
+  },
+  "warning": {
+    "unavailable": "Video is unavailable (private or deleted)",
+    "unavailablePlaylist": "{count} videos are unavailable (private or deleted)",
+    "live": "Live stream or premiere",
+    "livePlaylist": "{count} live streams or 0-duration videos",
+    "notEmbeddable": "Not embeddable (must watch on YouTube)",
+    "notEmbeddablePlaylist": "{count} videos cannot be embedded",
+    "duplicate": "Duplicate video",
+    "duplicatePlaylist": "{count} duplicate videos found",
+    "shortVideosGroup": "Contains several short videos (< 5 min)",
+    "overCap": "Playlist exceeds the 300 video cap"
+  },
   "feasible": {
     "ok": "Fits your plan",
     "tight": "Tight schedule",
@@ -81,6 +218,23 @@
   },
   "minor": {
     "blocked": "This feature requires guardian consent. Please ask a guardian to approve your account."
+  },
+  "assessment": {
+    "quiz": "Quiz",
+    "assignment": "Assignment",
+    "review": "Review",
+    "question": "Question",
+    "hint": "Hint",
+    "revealHint": "Reveal next hint",
+    "workedSolution": "Worked Solution",
+    "rubricFormula": "I identified the correct formula or principle",
+    "rubricSteps": "Intermediate steps and calculations are correct",
+    "rubricFinal": "Final value and unit are correct",
+    "selfEvaluation": "Self-Evaluation",
+    "submitAssignment": "Submit Assignment",
+    "verified": "AI-generated, verified",
+    "unverified": "AI-generated",
+    "reportIssue": "Report an issue"
   },
   "footer": {
     "disclaimer": "No ads. We embed YouTube videos and never copy them."

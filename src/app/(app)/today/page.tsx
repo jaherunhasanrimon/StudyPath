@@ -1,26 +1,33 @@
-import { useTranslations } from 'next-intl';
+'use client';
 
-/**
- * /today — protected route.
- * Phase 0: placeholder that shows when user is authenticated.
- * Auth check is handled by the (app) layout.
- */
+import { useState, useEffect } from 'react';
+import { TodayResponse } from '@/modules/plans/types';
+import { TodayClient } from '@/components/today/TodayClient';
+
 export default function TodayPage() {
-  const t = useTranslations();
+  const [data, setData] = useState<TodayResponse | null>(null);
+  const [loading, setLoading] = useState(true);
 
-  return (
-    <main id="main-content" className="flex flex-1 flex-col px-4 py-8">
-      <h1
-        className="text-ink font-semibold"
-        style={{
-          fontFamily: 'var(--font-display)',
-          fontSize: '40px',
-          lineHeight: '48px',
-        }}
-      >
-        {t('nav.today')}
-      </h1>
-      <p className="mt-4 text-slate">{t('today.empty', { nextClass: 'Monday 19:30' })}</p>
-    </main>
-  );
+  useEffect(() => {
+    fetch('/api/today')
+      .then((res) => res.json())
+      .then((d) => {
+        setData(d);
+        setLoading(false);
+      })
+      .catch(() => {
+        setLoading(false);
+      });
+  }, []);
+
+  if (loading || !data) {
+    return (
+      <main id="main-content" className="max-w-[720px] mx-auto px-4 py-8 space-y-6">
+        <div className="h-10 w-48 bg-mist/40 rounded-sheet animate-pulse" />
+        <div className="h-40 bg-mist/20 rounded-sheet animate-pulse" />
+      </main>
+    );
+  }
+
+  return <TodayClient initialData={data} />;
 }
